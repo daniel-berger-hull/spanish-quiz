@@ -1,0 +1,150 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="R_D2LDEzFtnu4Dfg-uzb">
+    <mxGraphModel dx="1426" dy="840" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-6" value="QuizPanel" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" parent="1" vertex="1">
+          <mxGeometry x="90" y="470" width="240" height="280" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-2" value="SuccessDisplay" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="660" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-3" value="QuestionDisplay" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="580" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-4" value="ProgressBar" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="500" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-7" value="QuizContent" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" parent="1" vertex="1">
+          <mxGeometry x="510" y="480" width="170" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-8" value="QuizQuestion" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="535" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-10" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.563;entryY=1.01;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="nhS7l-eiu6xcz6716T4Z-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="606" y="710" as="sourcePoint" />
+            <mxPoint x="655" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-11" value="Generates" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="nhS7l-eiu6xcz6716T4Z-10" vertex="1" connectable="0">
+          <mxGeometry x="0.227" y="-9" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-9" value="QuizBuilder" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="520" y="707" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-12" value="" style="endArrow=classic;html=1;rounded=0;entryX=-0.013;entryY=0.395;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="nhS7l-eiu6xcz6716T4Z-9" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="330" y="730" as="sourcePoint" />
+            <mxPoint x="380" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-13" value="Is Using" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="nhS7l-eiu6xcz6716T4Z-12" vertex="1" connectable="0">
+          <mxGeometry x="0.0318" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-14" value="App" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="230" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.833;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="nhS7l-eiu6xcz6716T4Z-14" target="nhS7l-eiu6xcz6716T4Z-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="350" as="sourcePoint" />
+            <mxPoint x="280" y="300" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="290" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-16" value="Instanciates" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="nhS7l-eiu6xcz6716T4Z-15" vertex="1" connectable="0">
+          <mxGeometry x="-0.0307" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-17" value="FinalResultPanel" style="rounded=0;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;" parent="1" vertex="1">
+          <mxGeometry x="860" y="480" width="240" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-20" value="ResultDisplay" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="930" y="510" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-21" value="" style="endArrow=classic;html=1;rounded=0;entryX=0.125;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="nhS7l-eiu6xcz6716T4Z-17" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="260" as="sourcePoint" />
+            <mxPoint x="560" y="210" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="890" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nhS7l-eiu6xcz6716T4Z-22" value="Instanciates" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="nhS7l-eiu6xcz6716T4Z-21" vertex="1" connectable="0">
+          <mxGeometry x="0.59" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-1" value="Verbs Bank" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="980" y="699" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-2" value="AVerbs Bank" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="980" y="800" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-3" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="nhS7l-eiu6xcz6716T4Z-9" target="2t5GPBYQmOU5cZfcbnO7-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="700" y="748" as="sourcePoint" />
+            <mxPoint x="980" y="747.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-4" value="Is Using" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="2t5GPBYQmOU5cZfcbnO7-3">
+          <mxGeometry x="0.0318" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-5" value="" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="nhS7l-eiu6xcz6716T4Z-9" target="2t5GPBYQmOU5cZfcbnO7-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="839" as="sourcePoint" />
+            <mxPoint x="970" y="841" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="750" y="737" />
+              <mxPoint x="750" y="840" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-6" value="Is Using" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="2t5GPBYQmOU5cZfcbnO7-5">
+          <mxGeometry x="0.0318" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-7" value="Randomizer" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="555" y="910" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-8" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.6;entryY=0.013;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="2t5GPBYQmOU5cZfcbnO7-7">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="600" y="770" as="sourcePoint" />
+            <mxPoint x="680" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-9" value="Should be using instead this" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="2t5GPBYQmOU5cZfcbnO7-8">
+          <mxGeometry x="-0.0075" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-10" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="2t5GPBYQmOU5cZfcbnO7-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="640" y="950" as="sourcePoint" />
+            <mxPoint x="690" y="900" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1020" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2t5GPBYQmOU5cZfcbnO7-11" value="Should access the Bank&amp;nbsp;&lt;div&gt;file instead,&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;and not&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212)); color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;the QuizBuilder&lt;/span&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="2t5GPBYQmOU5cZfcbnO7-10">
+          <mxGeometry x="-0.1361" y="2" relative="1" as="geometry">
+            <mxPoint y="27" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,52 @@
+
+h2 {
+    margin: 0px;
+}
+
+p {
+    margin: 0px;
+    margin-left: 10px;
+}
+
+.selection-card {
+    margin: auto;
+    margin-top: 10px;
+    padding: 10px;
+    display: grid;
+
+    grid-template-columns:  1fr 5fr;
+  
+    width: 90%;
+    background-color: #5297ff;
+    color: white;
+    border-radius: 10px;
+}
+
+.selection-card .logo {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+  text-align: left;
+  margin: 3px;
+}
+
+.selection-card .title {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+  text-align: left;
+}
+
+
+
+.selection-card .main-text {
+  grid-column: 2 / 3;
+  grid-row: 1/ 2;
+  text-align: left;
+}
+
+
+.selection-card:hover {
+    background-color: #09377c;
+    box-shadow: 0px 0px 10px  2px white;
+}
+
+

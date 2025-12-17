@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+#app {
+  display: flex;
+  flex-direction: column;
+  width: 40em;
+  height: 40em;
+  background-color: #2460e3;
+  border-radius: 25px;
+}
+
+
+#app #page-title {
+  flex-grow: 1; /* default 0 */
+  color: white;
+}
+
+
+#app #page-core {
+  flex-grow: 15; /* default 0 */
+}
+
+
+

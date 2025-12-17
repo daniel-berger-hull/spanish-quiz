@@ -1,0 +1,92 @@
+ /* restart-button needed to position the button. Adjust the width as needed */
+.restart-button {
+  width: 215px;
+  height: 70px;
+
+  margin: auto;
+  /* padding: 10rem; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* background-color: black; */
+
+  color: white;
+  text-align: center;
+}
+
+
+.restart-button .inner-button {
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 180px;
+  /* padding: 1.5rem; */
+  /* margin-top: 25px; */
+  background: white;
+  color: #48abe0;
+  text-align: center;
+  border-radius: 35px;
+  cursor: pointer;
+
+}
+
+
+
+
+.restart-button img {
+  width: 214px;
+  height: 69px;
+  
+  height: auto;
+  margin: auto;
+  transition: width 2s,height 2s;
+
+   border-style: solid;
+   border-width: 2px;
+   border-radius: 35px;
+   border-color: #808080;
+}
+.restart-button img:hover {
+
+  box-shadow: 0 0 30px 25px #48abe0;
+
+}
+
+
+
+.restart-button-backup {
+  margin: auto;
+  width: 215px;
+  height: 70px;
+}
+
+
+.restart-button-backup img {
+  width: 214px;
+  height: 69px;
+  
+  height: auto;
+  margin: auto;
+  transition: width 2s,height 2s;
+
+   border-style: solid;
+   border-width: 2px;
+   border-radius: 35px;
+   border-color: #808080;
+}
+
+
+
+.restart-button img:hover {
+   
+/*   box-shadow: 3px 3px 3px white; */
+
+   border-color: white;
+   border-width: 4px;
+
+
+}
+
+

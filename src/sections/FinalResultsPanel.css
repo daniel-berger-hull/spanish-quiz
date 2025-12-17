@@ -1,0 +1,19 @@
+#results-panel {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    
+    width: 90%;
+    min-height: 400px;
+    color: white;
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+#results-panel #header-section{
+    background-color: red;
+}
+
+
+

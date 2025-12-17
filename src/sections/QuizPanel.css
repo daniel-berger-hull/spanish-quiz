@@ -1,0 +1,38 @@
+#quiz-panel {
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    
+    width: 90%;
+    min-height: 400px;
+    background-color: white;
+    color: black;
+    border-radius: 15px;
+}
+
+
+#quiz-panel #header-section{
+    flex-grow: 1; /* default 0 */
+    padding: 10px 5px;
+}
+
+
+#quiz-panel #page-core {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 15; /* default 0 */
+}
+
+
+
+#quiz-panel .good {
+    background-color: #75c34c;
+}
+
+#quiz-panel .incorrect {
+    background-color: #ff001b;
+}
+
+
+
+

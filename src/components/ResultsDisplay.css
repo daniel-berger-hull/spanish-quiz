@@ -1,0 +1,67 @@
+.results-display {
+
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 20px;
+}
+
+.results-display #icon {
+    text-align: center;
+}
+
+.results-display img {
+    width: 100px;
+    text-align: center;
+}
+
+
+
+.results-display #outcome-message {
+    font-weight: 900;
+    font-size: 20px;
+    text-shadow: 2px 2px 2px black;
+}
+
+.results-display  .pass {
+    color: #addf7c;
+}
+
+.results-display .fail {
+    color: #c03947;
+}
+
+
+.results-display #score-section {
+    margin: auto;
+    margin-top: 10px;
+
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: #558afd;
+    border-radius: 10px;
+}
+
+.results-display #score-text {
+    font-size: 60px;
+    font-weight: 900;
+}
+
+.results-display .seperator {
+    width: 100%;
+
+    border-bottom-color: #013199;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+}
+
+
+
+
+
+
+
+
+

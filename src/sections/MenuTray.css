@@ -1,0 +1,33 @@
+#menu-tray {
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: auto;
+  width: 40%;
+  background-color: #5297ff;
+  border-radius: 10px;
+}
+
+#menu-tray img {
+
+    margin: 3px;
+    transition: transform 0.5s ease-in; /* Transition for rotation */
+}
+
+#menu-tray img:hover {
+
+    transform: scale(1.35); /* Rotate on hover */
+
+    border-color: #0e1525;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 50%;
+}
+
+#menu-tray .button-image {
+    background-color: red;
+    /*background-image: url("paper.gif"); */
+}
+
+

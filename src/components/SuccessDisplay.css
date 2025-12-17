@@ -1,0 +1,49 @@
+.success-display {
+    visibility: visible;
+    opacity: 1.0; 
+    font-size: 50px;
+    font-weight: 900;
+
+    transition-property: opacity;
+    transition-duration: 2s;
+}
+
+
+.success-display:hover {
+    opacity: 0.1;
+}
+
+.fade-in {
+    opacity: 0.0; 
+    background-color: yellow;
+}
+
+
+.animate-text {
+  animation: disappear 2s forwards;
+}
+
+@keyframes disappear {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+}
+
+
+
+
+.success-display .success {
+    color: green;
+
+}
+
+.success-display .fail {
+    color: red;
+}
+
+

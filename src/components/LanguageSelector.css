@@ -1,0 +1,41 @@
+.language-selector {
+    margin: auto;
+    width: 70%;
+    
+}
+
+
+.language-selector  img {
+    width: 50px;
+    text-align: center;
+  }
+
+
+.language-description {
+    display: flex;
+    flex-direction: row;
+    width: 50%;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    
+}
+
+
+ .spanish-style  {
+    font-size: 20px;
+    font-weight: 900;
+    text-shadow: 2px 2px 2px black;
+    color: #01b563;
+
+}
+
+.english-style  {
+    
+    font-size: 20px;
+    font-weight: 900;
+    text-shadow: 2px 2px 2px black;
+
+    color: #db1b1b;
+  };
+

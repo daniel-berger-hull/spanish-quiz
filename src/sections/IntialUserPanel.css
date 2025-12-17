@@ -1,0 +1,37 @@
+#initial-user-panel {
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    min-height: 400px;
+    
+}
+
+
+
+#initial-user-panel #page-core {
+  flex-grow: 5; /* default 0 */
+}
+
+#initial-user-panel #instruction-text {
+  color: yellow;
+  font-weight: 900;
+  animation-name: instructionTextAnimation;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes instructionTextAnimation {
+  
+  0%   { color: yellow; }
+  50%  { color: lightgreen;   }
+  100% { color: yellow; }
+}
+
+
+#initial-user-panel #menu-tray {
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+
