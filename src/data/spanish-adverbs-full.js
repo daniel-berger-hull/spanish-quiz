@@ -95,6 +95,9 @@ export const SPANISH_ADVERBS = [
 { "spanish" : "A dónde" , "english" : "Where", "frequency" : 1 },
 { "spanish" : "Donde" , "english" : "Where", "frequency" : 1 },
 { "spanish" : "Cuando" , "english" : "When", "frequency" : 50 },
+{ "spanish" : "Quien" , "english" : "Who", "frequency" : 50 },
+{ "spanish" : "Que" , "english" : "What", "frequency" : 50 },
+
 { "spanish" : "Como" , "english" : "As" , "frequency" : 1 }
 ];
         
