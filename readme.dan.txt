@@ -2,6 +2,8 @@ To Do:
 =====
 
 
+  * Include a quiz on the words (There is now a data file in the /src/data folder)
+
   * Add a way to choose the number of questions to be asked (default is now 10)
 
 
